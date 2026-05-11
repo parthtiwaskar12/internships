@@ -1,0 +1,254 @@
+:root {
+  /* UPTOSKILLS Design System - Dark Theme */
+  --font-size: 16px;
+
+  /* Color Tokens - Dark Theme from Screenshot */
+  --cyan: #00e5ff;
+  --cyan-light: rgba(0, 229, 255, 0.15);
+  --cyan-dark: #00a8cc;
+  --navy: #0a0f1c;
+  --dark-bg: #0a0f1c;
+  --dark-card: #1a1f2e;
+  --dark-card-2: #242b3d;
+  --orange: #ff8c42;
+  --orange-bright: #ff8555;
+  --green: #00ff88;
+  --purple: #b366ff;
+  --purple-light: #d4a5ff;
+  --teal: #00e5ff;
+  --amber: #ffd700;
+  --red: #ff5252;
+  --red-dark: #ff1744;
+
+  /* Grayscale - Dark Theme */
+  --white: #ffffff;
+  --gray-200: rgba(255, 255, 255, 0.15);
+  --gray-300: rgba(255, 255, 255, 0.08);
+  --gray-400: rgba(255, 255, 255, 0.2);
+  --bg-light: var(--dark-bg);
+  --text-dark: #ffffff;
+  --text-mid: #e2e8f0;
+  --text-secondary: #cbd5e1;
+  --text-faint: rgba(255, 255, 255, 0.7);
+  --text-color-dark: #ffffff; /* Pure white for maximum visibility */
+
+  /* Gradients */
+  --topbar-gradient: linear-gradient(
+    90deg,
+    rgba(10, 15, 28, 0.98) 0%,
+    rgba(0, 229, 255, 0.1) 45%,
+    rgba(10, 15, 28, 0.98) 100%
+  );
+  --sidebar-gradient: linear-gradient(
+    180deg,
+    rgba(10, 15, 28, 0.98) 0%,
+    rgba(179, 102, 255, 0.1) 100%
+  );
+  --page-gradient:
+    radial-gradient(
+      1200px circle at 40% -20%,
+      rgba(0, 229, 255, 0.12),
+      transparent 55%
+    ),
+    radial-gradient(
+      900px circle at 80% 30%,
+      rgba(179, 102, 255, 0.12),
+      transparent 50%
+    ),
+    radial-gradient(
+      600px circle at 20% 80%,
+      rgba(255, 140, 66, 0.08),
+      transparent 40%
+    ),
+    linear-gradient(180deg, rgba(10, 15, 28, 1) 0%, rgba(20, 25, 40, 1) 100%);
+
+  /* Semantic Mappings - Dark Theme */
+  --background: var(--dark-bg);
+  --foreground: var(--text-color-dark);
+  --card: var(--dark-card);
+  --card-foreground: var(--text-color-dark);
+  --popover: var(--dark-card);
+  --popover-foreground: var(--text-color-dark);
+  --primary: var(--cyan);
+  --primary-foreground: var(--white);
+  --secondary: var(--dark-card-2);
+  --secondary-foreground: var(--text-color-dark);
+  --muted: var(--gray-300);
+  --muted-foreground: var(--text-mid);
+  --accent: var(--orange);
+  --accent-foreground: var(--white);
+  --destructive: var(--red);
+  --destructive-foreground: var(--text-dark);
+  --border: var(--gray-200);
+  --input: transparent;
+  --input-background: rgba(255, 255, 255, 0.06);
+  --switch-background: var(--gray-300);
+  --ring: var(--teal);
+
+  /* Chart Colors - Pragati themed */
+  --chart-1: var(--teal);
+  --chart-2: var(--orange);
+  --chart-3: var(--purple);
+  --chart-4: var(--green);
+  --chart-5: var(--amber);
+
+  /* Border Radius - Pragati Scale */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+  --radius: var(--radius-md);
+
+  /* Spacing Scale - Base Unit 4px */
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+
+  /* Typography Weights */
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Typography Sizes - Desktop */
+  --text-page-title: 32px;
+  --text-section-heading: 24px;
+  --text-body: 16px;
+  --text-caption: 13px;
+  --text-button: 15px;
+  --text-code: 14px;
+
+  /* Sidebar Colors */
+  --sidebar: var(--dark-card);
+  --sidebar-foreground: var(--white);
+  --sidebar-primary: var(--cyan);
+  --sidebar-primary-foreground: var(--white);
+  --sidebar-accent: rgba(255, 255, 255, 0.08);
+  --sidebar-accent-foreground: var(--white);
+  --sidebar-border: rgba(255, 255, 255, 0.08);
+  --sidebar-ring: var(--cyan);
+
+  /* Shadows */
+  --shadow-card:
+    0 8px 32px rgba(0, 0, 0, 0.5), 0 2px 8px rgba(0, 229, 255, 0.2);
+  --shadow-hover:
+    0 12px 40px rgba(0, 229, 255, 0.3), 0 4px 12px rgba(179, 102, 255, 0.2);
+  --shadow-glow: 0 0 25px rgba(0, 229, 255, 0.4);
+  --shadow-inset: inset 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.dark {
+  --background: var(--dark-bg);
+  --foreground: var(--text-color-dark);
+  --card: var(--dark-card);
+  --card-foreground: var(--text-color-dark);
+  --popover: var(--dark-card);
+  --popover-foreground: var(--text-color-dark);
+  --primary: var(--cyan);
+  --primary-foreground: var(--white);
+  --secondary: var(--dark-card-2);
+  --secondary-foreground: var(--text-color-dark);
+  --muted: var(--gray-300);
+  --muted-foreground: var(--text-mid);
+  --accent: var(--orange);
+  --accent-foreground: var(--white);
+  --destructive: var(--red);
+  --destructive-foreground: var(--white);
+  --border: var(--gray-200);
+  --input: var(--gray-300);
+  --ring: var(--cyan);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: var(--dark-card);
+  --sidebar-foreground: var(--white);
+  --sidebar-primary: var(--cyan);
+  --sidebar-primary-foreground: var(--white);
+  --sidebar-accent: rgba(255, 255, 255, 0.08);
+  --sidebar-accent-foreground: var(--white);
+  --sidebar-border: rgba(255, 255, 255, 0.08);
+  --sidebar-ring: var(--cyan);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+    outline-color: var(--ring);
+  }
+
+  body {
+    background-image: var(--page-gradient);
+    background-attachment: fixed;
+    color: var(--foreground);
+  }
+
+  /**
+  * Default typography styles for HTML elements (h1-h4, p, label, button, input).
+  * These are in @layer base, so Tailwind utility classes (like text-sm, text-lg) automatically override them.
+  */
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  h1 {
+    font-size: var(--text-page-title);
+    font-weight: var(--font-weight-bold);
+    line-height: 1.4;
+    color: var(--text-dark);
+  }
+
+  h2 {
+    font-size: var(--text-section-heading);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.4;
+    color: var(--text-dark);
+  }
+
+  h3 {
+    font-size: 20px;
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.5;
+  }
+
+  h4 {
+    font-size: var(--text-body);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.5;
+  }
+
+  p {
+    font-size: var(--text-body);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.6;
+    color: var(--text-dark);
+  }
+
+  label {
+    font-size: var(--text-caption);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+    color: var(--text-mid);
+  }
+
+  button {
+    font-size: var(--text-button);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--text-body);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+}

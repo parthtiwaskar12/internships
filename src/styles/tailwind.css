@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@import "../**/*.{js,ts,jsx,tsx}";
+
+@import "tw-animate-css";
